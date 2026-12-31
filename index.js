@@ -350,6 +350,7 @@ function applyLanguage() {
         ["#news-title", "News", "消息"],
         [".news-memory-title", "Remaking CATS From Memory!!", "只憑記憶，能還原貓咪嗎？"],
         [".news-eggeggfox-title", "I challenge eggeggfox!? (in TBC Puzzle Game)", "我挑戰蛋蛋狐來拼一堆貓咪！？"],
+        [".news-reaction-title", "Reacting to Your Wild Creations! (And Ringing in the New Year)", "來看大家超扯的創意！(順便跨年)"],
         ["#news-audio-credit-label", "Credit:", "音樂來源："],
         ["#copyright-owner", "2026 Magma - Website code and original content.", "2026 阿岩 - 網站程式與原創內容。"],
         ["#copyright-ponos", "The Battle Cats name, characters, and related materials are the property of PONOS Corp.", "貓咪大戰爭之名稱、角色及相關素材權利歸 PONOS Corp. 所有。"],
